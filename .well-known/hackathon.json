@@ -1,0 +1,12 @@
+{
+  "name": "KnowledgeScout",
+  "version": "1.0.0",
+  "description": "Document Q&A system with semantic search capabilities",
+  "author": "v0",
+  "endpoints": {
+    "health": "/api/health",
+    "meta": "/api/_meta",
+    "docs": "/api/docs",
+    "ask": "/api/ask"
+  }
+}
